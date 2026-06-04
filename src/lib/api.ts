@@ -1,7 +1,7 @@
 import { NearbyCheckResult, SurveySubmitResponse, GetAllSurveysResponse } from '@/types';
 import { compressImages } from './compress';
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || '';
+const API_BASE = (process.env.NEXT_PUBLIC_API_URL || '').replace(/\/$/, '');
 
 /**
  * Check if a nearby house has already been surveyed.
